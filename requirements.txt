@@ -1,0 +1,8 @@
+gradio
+ollama
+chromadb
+langchain
+langchain-community
+pypdf
+beautifulsoup4
+pandas

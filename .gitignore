@@ -1,0 +1,8 @@
+VectorStore/
+__pycache__/
+*.pyc
+.venv/
+flagged/
+data/*.pdf
+data/*.csv
+!data/sample.csv
